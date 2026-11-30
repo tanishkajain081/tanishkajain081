@@ -73,15 +73,43 @@
   <tr>
     <td width="50%" valign="top">
       <h3>&lt;/&gt; AI Code Reviewer</h3>
-      <p>An AI-powered code review application that analyses submitted code, identifies syntax and logical issues, and provides corrected code with actionable suggestions. Supports contextual follow-up conversations.</p>
-      <p><strong>Tech:</strong> React, JavaScript, Node.js, Express, Claude/OpenAI APIs, Monaco Editor, Docker</p>
-      <a href="https://github.com/tanishkajain081?tab=repositories">Explore repositories ↗</a>
+      <p>
+        An AI-powered code review application that analyses submitted
+        code, identifies syntax and logical issues, and provides corrected
+        code with actionable suggestions. Supports contextual follow-up
+        conversations.
+      </p>
+      <p>
+        <strong>Tech:</strong> React, JavaScript, Node.js, Express,
+        Claude/OpenAI APIs, Monaco Editor, Docker
+      </p>
     </td>
+
     <td width="50%" valign="top">
       <h3>👩🏻‍💻 AI Interview Platform</h3>
-      <p>A full-stack mock interview platform that generates contextual interview questions and provides feedback on technical knowledge, communication, confidence, and problem-solving.</p>
-      <p><strong>Tech:</strong> Next.js, React, TypeScript, Supabase, Gemini AI, Tailwind CSS, Shadcn UI, Stream SDK</p>
-      <a href="https://github.com/tanishkajain081?tab=repositories">Explore repositories ↗</a>
+      <p>
+        A full-stack mock interview platform that generates contextual
+        interview questions and provides feedback on technical knowledge,
+        communication, confidence, and problem-solving.
+      </p>
+      <p>
+        <strong>Tech:</strong> Next.js, React, TypeScript, Supabase,
+        Gemini AI, Tailwind CSS, Shadcn UI, Stream SDK
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <a href="YOUR_AI_CODE_REVIEWER_REPO_URL">
+        🔗 Explore Repository →
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <a href="YOUR_AI_INTERVIEW_PLATFORM_REPO_URL">
+        🔗 Explore Repository →
+      </a>
     </td>
   </tr>
 </table>
