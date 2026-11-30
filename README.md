@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Tanishka Jain 👋
+# Hey, I'm Tanishka Jain 👋
 
 ### Full Stack Developer | AI & Generative AI Enthusiast | Building Intelligent Web Applications
 
@@ -135,6 +135,3 @@ I'm always interested in connecting with developers, learning from the community
   <a href="https://github.com/tanishkajain081">GitHub</a>
 </p>
 
-<div align="center">
-  <i>“Keep learning, keep building, and keep shipping.”</i>
-</div>
