@@ -69,15 +69,14 @@
 
 ## 🚀 Featured Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>&lt;/&gt; AI Code Reviewer</h3>
       <p>
-        An AI-powered code review application that analyses submitted
-        code, identifies syntax and logical issues, and provides corrected
-        code with actionable suggestions. Supports contextual follow-up
-        conversations.
+        An AI-powered code review application that analyses submitted code,
+        identifies syntax and logical issues, and provides corrected code
+        with actionable suggestions. Supports contextual follow-up conversations.
       </p>
       <p>
         <strong>Tech:</strong> React, JavaScript, Node.js, Express,
@@ -100,22 +99,19 @@
   </tr>
 
   <tr>
-    <td width="50%" valign="top">
-      <a href="YOUR_AI_CODE_REVIEWER_REPO_URL">
+    <td align="left">
+      <a href="YOUR_CODE_REVIEWER_REPOSITORY_LINK">
         🔗 Explore Repository →
       </a>
     </td>
 
-    <td width="50%" valign="top">
-      <a href="YOUR_AI_INTERVIEW_PLATFORM_REPO_URL">
+    <td align="left">
+      <a href="YOUR_INTERVIEW_PLATFORM_REPOSITORY_LINK">
         🔗 Explore Repository →
       </a>
     </td>
   </tr>
 </table>
-
-> **To make these project cards link directly to the code:** replace each “Explore repositories” URL with the corresponding repository URL once the project repositories are public.
-
 ---
 
 ## 📊 GitHub Analytics
