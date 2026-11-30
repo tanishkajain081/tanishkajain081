@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Tanishka Jain 👋
+# Hey, I'm Tanishka Jain 👋🏻
 
 ### Full Stack Developer | AI & Generative AI Enthusiast | Building Intelligent Web Applications
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## 🙋🏻‍♀️ About Me
 
 - 🎓 Computer Science undergraduate at **Poornima Institute of Engineering and Technology**.
 - 💻 Interested in **full-stack engineering, frontend development, and AI-powered applications**.
@@ -72,13 +72,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 AI Code Reviewer</h3>
+      <h3>`</>` AI Code Reviewer</h3>
       <p>An AI-powered code review application that analyses submitted code, identifies syntax and logical issues, and provides corrected code with actionable suggestions. Supports contextual follow-up conversations.</p>
       <p><strong>Tech:</strong> React, JavaScript, Node.js, Express, Claude/OpenAI APIs, Monaco Editor, Docker</p>
       <a href="https://github.com/tanishkajain081?tab=repositories">Explore repositories ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎙️ AI Interview Platform</h3>
+      <h3>👩🏻‍💻 AI Interview Platform</h3>
       <p>A full-stack mock interview platform that generates contextual interview questions and provides feedback on technical knowledge, communication, confidence, and problem-solving.</p>
       <p><strong>Tech:</strong> Next.js, React, TypeScript, Supabase, Gemini AI, Tailwind CSS, Shadcn UI, Stream SDK</p>
       <a href="https://github.com/tanishkajain081?tab=repositories">Explore repositories ↗</a>
