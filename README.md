@@ -66,7 +66,6 @@
 </p>
 
 ---
-
 ## 🚀 Featured Projects
 
 <table width="100%">
@@ -83,7 +82,6 @@
         Claude/OpenAI APIs, Monaco Editor, Docker
       </p>
     </td>
-
     <td width="50%" valign="top">
       <h3>👩🏻‍💻 AI Interview Platform</h3>
       <p>
@@ -104,7 +102,6 @@
         🔗 Explore Repository →
       </a>
     </td>
-
     <td align="left">
       <a href="YOUR_INTERVIEW_PLATFORM_REPOSITORY_LINK">
         🔗 Explore Repository →
