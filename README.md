@@ -120,9 +120,6 @@
 <a href="https://github.com/tanishkajain081?tab=repositories">
   <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github" alt="View all repositories" />
 </a>
-<a href="https://github.com/tanishkajain081?tab=stars">
-  <img src="https://img.shields.io/badge/Repositories_I've_Starredstyle=for-the-badge&logo=github" alt="Repositories starred" />
-</a>
 
 </div>
 
